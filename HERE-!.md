@@ -1,3 +1,7 @@
+Pour la recherche lbc :
+
+https://www.leboncoin.fr/ventes_immobilieres/offres/limousin/?th=1&q=lac%20or%20foret%20or%20%22grand%20terrain%22%20or%20%22corps%20de%20ferme%22%20or%20pierre%20or%20ferme&ret=1&ret=3
+
 Exemple maison pas cher du tout, pas trop loin de limoges, perdu, avec possibilité d'agrandissement.*
 Pas un coup de coeur, mais 120k. Le genre de truc que je pourrais meme prendre tout seul avec un crédit sur 15 ans sans apport x)
 
