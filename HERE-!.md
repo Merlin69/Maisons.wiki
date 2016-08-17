@@ -3,3 +3,8 @@ Pas un coup de coeur, mais 120k. Le genre de truc que je pourrais meme prendre t
 
 https://www.leboncoin.fr/ventes_immobilieres/1003541421.htm?ca=14_s
 
+Pire, moins bien, mais dans le genre on achete vite, et on renove... 
+
+https://www.leboncoin.fr/ventes_immobilieres/923555632.htm?ca=14_s
+
+Enfin j'ai pas chjerché beaucoup hein. Mais ca représente juste le fait que tu peux trouver des trucs vraiment sympa pou pas cher du tout. 
