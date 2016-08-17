@@ -8,3 +8,7 @@ Pire, moins bien, mais dans le genre on achete vite, et on renove...
 https://www.leboncoin.fr/ventes_immobilieres/923555632.htm?ca=14_s
 
 Enfin j'ai pas chjerché beaucoup hein. Mais ca représente juste le fait que tu peux trouver des trucs vraiment sympa pou pas cher du tout. 
+
+-> La y'a du calibre. Tu peux louer des parties et tout, c'est deja habitable, et ... Pas trop cher du tout. (Bon mais c'est plus loin de limoges par contre)
+
+https://www.leboncoin.fr/ventes_immobilieres/971163003.htm?ca=14_s
