@@ -1,3 +1,7 @@
+VOILA LE GENRE DE TRUC PARFAIT :+1: 
+
+https://www.leboncoin.fr/ventes_immobilieres/983752751.htm?ca=14_s
+
 Pour la recherche lbc :
 
 https://www.leboncoin.fr/ventes_immobilieres/offres/limousin/?th=1&q=lac%20or%20foret%20or%20%22grand%20terrain%22%20or%20%22corps%20de%20ferme%22%20or%20pierre%20or%20ferme&ret=1&ret=3
