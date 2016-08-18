@@ -1,6 +1,6 @@
 Donc c'est sur les paris sportifs. 
 
-Le principe se base sur le fait que les bookers (nom donné à ceux qui donnent une estimation des cotes) cherchent a gagner le max de thunes, PAS a coller avec la "réalité" des chances de win des deux parties. (leur algo est fait composé de trois parties : en fonction du résultat pur estimé mathématiquement (via un systeme complexe d'elo par exemple), de la thunes mis dans chaque résultat, et d'un biais)
+Le principe se base sur le fait que les bookers (nom donné à ceux qui donnent une estimation des cotes) cherchent a gagner le max de thunes, PAS a coller avec la "réalité" des chances de win des equipes. (leur algo est fait composé de trois parties : en fonction du résultat pur estimé mathématiquement (via un systeme complexe d'elo par exemple), de la thunes mis dans chaque résultat, et d'un biais)
 
 Exemple, match roumanie/france de l'euro, les cotes (genre une semaine avant) étaient d'environ : 
 
