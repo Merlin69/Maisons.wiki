@@ -1,3 +1,7 @@
+08 09 2016 encore dispo, demande en cours
+http://www.seloger.com/annonces/achat/maison/saint-julien-vocance-07/111495275.htm?div=2230,2251&idtt=2&idtypebien=13,2&LISTING-LISTpg=2&pxmax=200000&pxmin=30000&surf_terrainmin=30000&tri=initial
+
+
 MDR
 
 https://www.leboncoin.fr/ventes_immobilieres/909225047.htm?ca=3_s 
